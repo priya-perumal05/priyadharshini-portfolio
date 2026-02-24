@@ -1,73 +1,81 @@
-# Welcome to your Lovable project
+# Priyadharshini P – Portfolio
 
-## Project info
+Welcome to my portfolio repository! 👋  
+I’m **Priyadharshini P**, a B.Tech student in **Computer Science and Business Systems** with a strong interest in **Artificial Intelligence, chatbots, and full stack web development**. This repository showcases my learning projects, skills, and ongoing work as I grow in the tech world.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+---
 
-## How can I edit this code?
+## About Me
 
-There are several ways of editing your application.
+- Currently pursuing **B.Tech in CSBS** at **Panimalar Engineering College** (Expected Graduation: 2027)
+- Passionate about **AI, chatbot development, and building real-world applications**
+- Hands-on experience with **Python, FastAPI, HTML/CSS, and JavaScript**
+- Actively learning **Java** and exploring **AI-assisted systems and project coordination platforms**
+- Open to **internships, collaborations, and learning opportunities**
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## Skills
 
-Changes made via Lovable will be committed automatically to this repo.
+**Programming Languages:** Python (Beginner), Java (Beginner), JavaScript (Basic)  
+**Web Technologies:** HTML, CSS (Basic)  
+**Frameworks & Tools:** FastAPI (Beginner), Git (Basic)  
+**Databases:** SQL (Basic)  
+**AI & Emerging Tech:** AI chatbots (Introductory / Learning level)  
 
-**Use your preferred IDE**
+---
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## Experience
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+**Gen AI Developer Intern**  
+*Vulture Lines Tech Management Pvt. Ltd.* | 06/02/2025 – 07/02/2025
 
-Follow these steps:
+- Learned foundational concepts of **Generative AI**
+- Assisted in **AI-based development tasks**
+- Worked with **prompt-based AI tools** and real-world workflows
+- Collaborated with team members to understand **AI-assisted application development**
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+---
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+## Projects
 
-# Step 3: Install the necessary dependencies.
-npm i
+**Ongoing Learning Projects:**
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+1. **AI Chatbot** – Building a basic prompt-based AI chatbot as part of Generative AI learning  
+2. **Backend APIs using FastAPI** – Developing simple backend APIs to strengthen backend knowledge  
+3. **Web Development Practice** – Small projects using HTML, CSS, and JavaScript  
 
-**Edit a file directly in GitHub**
+> Check out the project folders for code, examples, and demos.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+---
 
-**Use GitHub Codespaces**
+## Services & Learning Support
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+- Beginner-level web development (HTML, CSS, simple JavaScript)  
+- Beginner AI chatbot projects (prompt-based)  
+- Simple backend API development using FastAPI  
+- Academic and learning support projects for students  
 
-## What technologies are used for this project?
+> Open to collaborations, internships, and guided learning opportunities.
 
-This project is built with:
+---
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## Contact Me
 
-## How can I deploy this project?
+- **Email:** priyadharshini.p0210@gmail.com  
+- **GitHub:** [github.com/priya-perumal05](https://github.com/priya-perumal05)  
+- **LinkedIn:** [linkedin.com/in/priyadharshini-p-b453842b2](https://www.linkedin.com/in/priyadharshini-p-b453842b2)
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+---
 
-## Can I connect a custom domain to my Lovable project?
+## Design & Inspiration
 
-Yes, you can!
+- Modern, minimal, and tech-focused style  
+- Clean light theme with **soft blue, white, and subtle gray tones**  
+- Responsive design suitable for desktop, tablet, and mobile  
+- Inspired by **GitHub-style cleanliness** and **startup-like modern UI**
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+---
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Thank you for visiting my portfolio! 🚀  
+Explore my projects, check out my code, and feel free to **connect for collaborations or learning opportunities**.
